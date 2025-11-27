@@ -121,7 +121,7 @@ AI-Business-Analyst/
 ├── README.md
 └── requirements.txt
 
-5. Технологии проекта
+4. Технологии проекта
 Backend
 
 FastAPI
