@@ -88,38 +88,34 @@ PDF создаётся из HTML-шаблона (Jinja2)
 
 3. Архитектура проекта
 AI-Business-Analyst/
-│
 ├── backend/
-│   ├── main.py
-│   │
-│   ├── requirements/
-│   │   ├── dialog_engine.py
-│   │   ├── builder.py
-│   │   ├── diagram_generator.py
-│   │   ├── diagrams.py
-│   │   └── document.py
-│   │
-│   ├── utils/
-│   │   ├── pdf_generator.py
-│   │   └── templates/
-│   │       ├── document.html
-│   │       └── styles.css
-│   │
-│   └── models/
-│       ├── analysis.py
-│       ├── dialogs.py
-│       └── requirements.py
+│ ├── main.py
+│ ├── requirements/
+│ │ ├── dialog_engine.py
+│ │ ├── builder.py
+│ │ ├── diagram_generator.py
+│ │ ├── diagrams.py
+│ │ └── document.py
+│ ├── utils/
+│ │ ├── pdf_generator.py
+│ │ └── templates/
+│ │ ├── document.html
+│ │ └── styles.css
+│ └── models/
+│ ├── analysis.py
+│ ├── dialogs.py
+│ └── requirements.py
 │
 ├── data/
-│   └── sessions.json
+│ └── sessions.json
 │
 ├── frontend/
-│   ├── app.py
-│   └── components/
-│       ├── chat.py
-│       ├── diagram_view.py
-│       ├── pdf_view.py
-│       └── requirements_view.py
+│ ├── app.py
+│ └── components/
+│ ├── chat.py
+│ ├── diagram_view.py
+│ ├── pdf_view.py
+│ └── requirements_view.py
 │
 ├── .env
 ├── README.md
