@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Документ требований</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            font-size: 14px;
+            color: #222;
+        }
+
+        h1, h2 {
+            color: #003366;
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .mermaid {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 6px;
+            white-space: pre-wrap;
+            font-family: monospace;
+        }
+
+        .title-page {
+            text-align: center;
+            margin-top: 120px;
+            margin-bottom: 140px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        td {
+            border-bottom: 1px solid #eee;
+            padding: 8px 4px;
+        }
+        td:first-child {
+            font-weight: bold;
+            width: 32%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="title-page">
+    <h1>Документ бизнес-требований</h1>
+    <h3>Сгенерировано AI Business Analyst</h3>
+</div>
+
+<hr>
+
+<!-- ==============================
+      BRD SECTIONS
+=============================== -->
+
+<div class="section">
+    <h2>Цель проекта</h2>
+    <p>{{ goal }}</p>
+</div>
+
+<div class="section">
+    <h2>Постановка проблемы</h2>
+    <p>{{ problem_statement }}</p>
+</div>
+
+<div class="section">
+    <h2>Акторы</h2>
+    <ul>
+        {% for item in actors %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>KPI</h2>
+    <ul>
+        {% for item in kpi %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Лидирующие индикаторы</h2>
+    <ul>
+        {% for item in leading_indicators %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Ограничения</h2>
+    <ul>
+        {% for item in constraints %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Риски</h2>
+    <ul>
+        {% for item in risks %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Критерии успеха</h2>
+    <p>{{ success_criteria }}</p>
+</div>
+
+<div class="section">
+    <h2>User Stories</h2>
+    <ul>
+        {% for item in user_stories %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Acceptance Criteria</h2>
+    <ul>
+        {% for item in acceptance_criteria %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Бизнес-правила</h2>
+    <ul>
+        {% for item in business_rules %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Scope In</h2>
+    <ul>
+        {% for item in scope_in %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Scope Out</h2>
+    <ul>
+        {% for item in scope_out %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Assumptions</h2>
+    <ul>
+        {% for item in assumptions %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+{% if mermaid_code %}
+<div class="section">
+    <h2>Диаграмма</h2>
+    <div class="mermaid">{{ mermaid_code }}</div>
+</div>
+{% endif %}
+
+</body>
+</html>
