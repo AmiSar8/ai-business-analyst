@@ -145,20 +145,29 @@ Gemini API (gemini-2.0-flash)
 
 5. Project Setup
 Install Dependencies
+```
 pip install -r requirements.txt
+```
 
 Run Backend
+```
 uvicorn backend.main:app --reload --port 8001
+```
 
 Run Frontend
+```
 streamlit run frontend/app.py
+```
 
 6. Environment Variables
 
 Create a .env file:
-
+```
 GEMINI_API_KEY=your_key
 MODEL_NAME=gemini-2.0-flash
+```
+
+
 
 
 
@@ -310,17 +319,24 @@ Gemini API (gemini-2.0-flash)
 
 5. Запуск проекта
 Установка зависимостей
+```
 pip install -r requirements.txt
+```
 
 Запуск Backend
+```
 uvicorn backend.main:app --reload --port 8001
+```
 
 Запуск Frontend
+```
 streamlit run frontend/app.py
+```
 
 6. Переменные окружения
 
 Создать файл .env:
-
+```
 GEMINI_API_KEY=your_key
 MODEL_NAME=gemini-2.0-flash
+```
