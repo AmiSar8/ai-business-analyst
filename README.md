@@ -87,6 +87,7 @@ PDF создаётся из HTML-шаблона (Jinja2)
 (Можно подключить реальный Confluence API при необходимости.)
 
 3. Архитектура проекта
+```   
 AI-Business-Analyst/
 ├── backend/
 │ ├── main.py
@@ -120,6 +121,7 @@ AI-Business-Analyst/
 ├── .env
 ├── README.md
 └── requirements.txt
+```
 
 4. Технологии проекта
 Backend
